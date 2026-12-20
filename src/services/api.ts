@@ -47,12 +47,24 @@ async function request<T>(url: string, options: RequestInit = {}): Promise<T> {
     headers,
   });
 
-  const data = (await response.json().catch(() => ({}))) as { error?: string } & T;
+  const contentType = response.headers.get('content-type') || '';
+  const isJson = contentType.includes('application/json');
+  const data = (isJson ? await response.json().catch(() => ({})) : {}) as { error?: string } & T;
   if (!response.ok) {
     if (response.status === 401) {
       setStoredSessionToken(null);
     }
+    if (!isJson) {
+      throw new Error(
+        response.status === 404
+          ? 'Layanan API server tidak ditemukan (404). Pastikan backend API sudah aktif di hosting.'
+          : `Layanan server sedang bermasalah (HTTP ${response.status}). Silakan coba lagi beberapa saat.`,
+      );
+    }
     throw new Error(data.error || 'Terjadi kesalahan saat berkomunikasi dengan server.');
+  }
+  if (!isJson) {
+    throw new Error('Respons server tidak valid. Pastikan routing /api mengarah ke backend aplikasi.');
   }
   return data;
 }

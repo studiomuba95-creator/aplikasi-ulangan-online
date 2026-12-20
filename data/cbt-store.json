@@ -793,6 +793,11 @@
       "token": "15e1582672745722a8343bc9f9bcdea93b57c04014c7564b",
       "userId": "usr_admin_demo",
       "createdAt": "2026-12-20T13:37:59.434Z"
+    },
+    {
+      "token": "v1.eyJ1aWQiOiJ1c3JfYWRtaW5fZGVtbyIsImlhdCI6MTc5Nzc3NjgwNjM1MywiZXhwIjoxNzk4MzgxNjA2MzUzLCJqdGkiOiJjMjcyZjJlYmE3ZjU3MjcwYmFmZGRjMTUifQ.2KLO8eMMJ6v65eNBrw7hIBxfQTdW902bxij9WLmSPrI",
+      "userId": "usr_admin_demo",
+      "createdAt": "2026-12-20T14:26:46.354Z"
     }
   ]
 }
