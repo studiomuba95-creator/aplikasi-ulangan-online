@@ -1,0 +1,798 @@
+{
+  "classes": [
+    {
+      "id": "cls_x_ipa_1",
+      "name": "X-IPA-1",
+      "gradeLevel": "X",
+      "academicYear": "2026/2027",
+      "createdAt": "2026-12-09T09:27:08.504Z"
+    },
+    {
+      "id": "cls_x_ipa_2",
+      "name": "X-IPA-2",
+      "gradeLevel": "X",
+      "academicYear": "2026/2027",
+      "createdAt": "2026-12-09T09:27:08.504Z"
+    },
+    {
+      "id": "cls_xi_tkj_2",
+      "name": "XI-TKJ-2",
+      "gradeLevel": "XI",
+      "academicYear": "2026/2027",
+      "createdAt": "2026-12-09T09:27:08.504Z"
+    },
+    {
+      "id": "cls_xii_ips_1",
+      "name": "XII-IPS-1",
+      "gradeLevel": "XII",
+      "academicYear": "2026/2027",
+      "createdAt": "2026-12-09T09:27:08.504Z"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "sub_mat",
+      "code": "MAT-10",
+      "name": "Matematika Wajib",
+      "createdAt": "2026-12-09T09:27:08.504Z"
+    },
+    {
+      "id": "sub_bin",
+      "code": "BIN-10",
+      "name": "Bahasa Indonesia",
+      "createdAt": "2026-12-09T09:27:08.504Z"
+    },
+    {
+      "id": "sub_kjd",
+      "code": "KJD-11",
+      "name": "Komputer & Jaringan Dasar",
+      "createdAt": "2026-12-09T09:27:08.504Z"
+    },
+    {
+      "id": "sub_fis",
+      "code": "FIS-10",
+      "name": "Fisika Dasar",
+      "createdAt": "2026-12-09T09:27:08.504Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "usr_admin_demo",
+      "role": "ADMIN",
+      "identityNumber": "12345",
+      "email": "admin@cendekia.sch.id",
+      "fullName": "Drs. Hendra Wijaya",
+      "classId": null,
+      "isActive": true,
+      "isDemo": true,
+      "demoPasswordHint": "admin:123",
+      "passwordHash": "91a7e2587a7d07c3cdd7a4400d813b93:f8db5da87b4892e2a1baf05e4316630165a67036471cdfdafc609fbfecf2d5b92d336a82ed3ee5dc58f5f1ff819fb28d5b04387bd28bcf487bd7d1e265bf0383",
+      "createdAt": "2026-12-09T09:27:08.504Z"
+    },
+    {
+      "id": "usr_guru_demo",
+      "role": "GURU",
+      "identityNumber": "1985041201",
+      "email": "siti.rahma@cendekia.sch.id",
+      "fullName": "Siti Rahmawati, S.Pd.",
+      "classId": null,
+      "isActive": true,
+      "isDemo": true,
+      "demoPasswordHint": "guru123",
+      "passwordHash": "f182c6adba8521ef56c85897de8a954e:323b1ce45f8bee774803fa28ff1c88220ac2ee6d0dc31ccbce6b62c7a27bc32a7c0c83ceb9d2458a8a8deceb97e51b00645e1f32ed83feba7554abe04c34819a",
+      "createdAt": "2026-12-09T09:27:08.504Z",
+      "encryptedPassword": "33cacc35fca4d0e26cd900ac:08d833a85080ec3a7f378a80eff275e9:e688fe98e6d35f"
+    },
+    {
+      "id": "usr_guru_2",
+      "role": "GURU",
+      "identityNumber": "1989110302",
+      "email": "agus.pratama@cendekia.sch.id",
+      "fullName": "Agus Pratama, M.Kom.",
+      "classId": null,
+      "isActive": true,
+      "isDemo": false,
+      "passwordHash": "d81195b89e5d81b1c1ba789c438d0d87:e89fd641dcb86d31cd8545e3f5fa50f39fabe62db397fb90ef746c6048d555429100d1cc1efde31ba9bced28e9b96e6a5d7b9d9c61eb71348ce26d8e9806eab1",
+      "createdAt": "2026-12-09T09:27:08.504Z",
+      "encryptedPassword": "9166044e461f0cf7d5ace025:b89847f3c7a9e57392717b37a7ccecc1:9db8f57b69e370"
+    },
+    {
+      "id": "usr_siswa_demo",
+      "role": "SISWA",
+      "identityNumber": "20261001",
+      "email": "budi.santoso@siswa.cendekia.sch.id",
+      "fullName": "Budi Santoso",
+      "classId": "cls_x_ipa_1",
+      "isActive": true,
+      "isDemo": true,
+      "demoPasswordHint": "siswa123",
+      "passwordHash": "b944f9c7f16900c056c4fa8e5427b843:2caa52dc754f610be4336fde390a619e042d08adfc532acd6943ff471d47dc093c2f3e68e8513207c69658e0be8527589593af16f8b45b66d656f58adfbbaf46",
+      "createdAt": "2026-12-09T09:27:08.504Z",
+      "encryptedPassword": "6c876bba3d28935624b1f409:5e6fede7f9f539ad0247529c3b9833a8:3cd9957d449605b5"
+    },
+    {
+      "id": "usr_siswa_2",
+      "role": "SISWA",
+      "identityNumber": "20261108",
+      "email": "nadia.putri@siswa.cendekia.sch.id",
+      "fullName": "Nadia Putri",
+      "classId": "cls_xi_tkj_2",
+      "isActive": true,
+      "isDemo": true,
+      "demoPasswordHint": "siswa123",
+      "passwordHash": "79f1a9646fe43bfb179a3c3babe2f6a0:b15c86d81617afd42aa2510e5f5a4d8f43b396f3a241bb5c697736097577958307c9cff5cc669eb7f89c77dcbafb3da72e2d4317c4f5a3a78fbb003c5497efdc",
+      "createdAt": "2026-12-09T09:27:08.504Z",
+      "encryptedPassword": "cbe18d92536765a9918ebc61:a4d33207a55ca5846009e65b811ecffe:ddfe5cb61e9705c7"
+    },
+    {
+      "id": "usr_siswa_3",
+      "role": "SISWA",
+      "identityNumber": "20261002",
+      "email": "rizky.maulana@siswa.cendekia.sch.id",
+      "fullName": "Rizky Maulana",
+      "classId": "cls_x_ipa_2",
+      "isActive": true,
+      "isDemo": false,
+      "passwordHash": "8c489d4c1c517fa936d46529c8ad8df8:4cacea6066d17464c85d0064757c8c86f9a160dc47358bc0076c84bb125c4bf10e24ff16d48fc8ea9d0b93849c69377595acb37d274eafc89464c3045dd54e38",
+      "createdAt": "2026-12-09T09:27:08.504Z",
+      "encryptedPassword": "b6bad0a5685109a4a463248b:b9d1dbcad36041baee5e28659676fe9f:45e88775f82b5fcd"
+    }
+  ],
+  "packages": [
+    {
+      "id": "pkg_mat_uts",
+      "title": "Paket A — Trigonometri & Persamaan Linear",
+      "subjectId": "sub_mat",
+      "teacherId": "usr_guru_demo",
+      "questionCount": 5,
+      "isTemporary": false,
+      "createdAt": "2026-12-09T09:27:08.504Z",
+      "status": "READY"
+    },
+    {
+      "id": "pkg_bin_uh1",
+      "title": "Paket B — Teks Eksposisi & Kebahasaan",
+      "subjectId": "sub_bin",
+      "teacherId": "usr_guru_demo",
+      "questionCount": 2,
+      "isTemporary": false,
+      "createdAt": "2026-12-09T09:27:08.504Z",
+      "status": "READY"
+    },
+    {
+      "id": "pkg_kjd_praktik",
+      "title": "Paket Uji Coba — Topologi & Subnetting IPv4",
+      "subjectId": "sub_kjd",
+      "teacherId": "usr_guru_2",
+      "questionCount": 4,
+      "isTemporary": true,
+      "createdAt": "2026-12-09T09:27:08.504Z",
+      "status": "READY"
+    },
+    {
+      "id": "pkg_fis_kinematika",
+      "title": "Paket A — Gerak Lurus & Dinamika Partikel",
+      "subjectId": "sub_fis",
+      "teacherId": "usr_guru_demo",
+      "questionCount": 4,
+      "isTemporary": false,
+      "createdAt": "2026-12-09T09:27:08.504Z",
+      "status": "READY"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_mat_1",
+      "packageId": "pkg_mat_uts",
+      "orderIndex": 1,
+      "type": "PG",
+      "weight": 10,
+      "prompt": "Nilai dari sin 30° + cos 60° adalah ...",
+      "options": {
+        "A": "0",
+        "B": "0,5",
+        "C": "1",
+        "D": "1,5",
+        "E": "2"
+      },
+      "correctOption": "C",
+      "createdAt": "2026-12-09T09:33:57.471Z",
+      "updatedAt": "2026-12-09T09:33:57.471Z"
+    },
+    {
+      "id": "q_mat_2",
+      "packageId": "pkg_mat_uts",
+      "orderIndex": 2,
+      "type": "PG",
+      "weight": 10,
+      "prompt": "Himpunan penyelesaian dari persamaan 2x + 6 = 14 adalah ...",
+      "options": {
+        "A": "{2}",
+        "B": "{3}",
+        "C": "{4}",
+        "D": "{5}",
+        "E": "{6}"
+      },
+      "correctOption": "C",
+      "createdAt": "2026-12-09T09:33:57.471Z",
+      "updatedAt": "2026-12-09T09:33:57.471Z"
+    },
+    {
+      "id": "q_mat_3",
+      "packageId": "pkg_mat_uts",
+      "orderIndex": 3,
+      "type": "PG",
+      "weight": 10,
+      "prompt": "Jika tan α = 3/4 dan α berada di kuadran I, maka nilai cos α adalah ...",
+      "options": {
+        "A": "3/5",
+        "B": "4/5",
+        "C": "5/4",
+        "D": "4/3",
+        "E": "5/3"
+      },
+      "correctOption": "B",
+      "createdAt": "2026-12-09T09:33:57.471Z",
+      "updatedAt": "2026-12-09T09:33:57.471Z"
+    },
+    {
+      "id": "q_mat_4",
+      "packageId": "pkg_mat_uts",
+      "orderIndex": 4,
+      "type": "PG",
+      "weight": 10,
+      "prompt": "Gradien garis yang melalui titik (2, 3) dan (4, 9) adalah ...",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5",
+        "E": "6"
+      },
+      "correctOption": "B",
+      "createdAt": "2026-12-09T09:33:57.471Z",
+      "updatedAt": "2026-12-09T09:33:57.471Z"
+    },
+    {
+      "id": "q_mat_5",
+      "packageId": "pkg_mat_uts",
+      "orderIndex": 5,
+      "type": "ESAI",
+      "weight": 20,
+      "prompt": "Sebuah tangga sepanjang 6 meter disandarkan pada dinding dengan sudut elevasi 60° terhadap lantai. Tentukan tinggi ujung tangga pada dinding beserta langkah penyelesaiannya!",
+      "essayKey": "Gunakan sin 60° = tinggi / panjang tangga. Tinggi = 6 × (1/2 √3) = 3√3 meter (≈ 5,2 meter).",
+      "createdAt": "2026-12-09T09:33:57.471Z",
+      "updatedAt": "2026-12-09T09:33:57.471Z"
+    },
+    {
+      "id": "q_kjd_1",
+      "packageId": "pkg_kjd_praktik",
+      "orderIndex": 1,
+      "type": "PG",
+      "weight": 10,
+      "prompt": "Topologi jaringan yang menggunakan satu perangkat pusat (switch/hub) untuk menghubungkan semua node disebut topologi ...",
+      "options": {
+        "A": "Bus",
+        "B": "Ring",
+        "C": "Star",
+        "D": "Mesh",
+        "E": "Tree"
+      },
+      "correctOption": "C",
+      "createdAt": "2026-12-09T09:33:57.471Z",
+      "updatedAt": "2026-12-09T09:33:57.471Z"
+    },
+    {
+      "id": "q_kjd_2",
+      "packageId": "pkg_kjd_praktik",
+      "orderIndex": 2,
+      "type": "PG",
+      "weight": 10,
+      "prompt": "Subnet mask default untuk IPv4 kelas C (/24) adalah ...",
+      "options": {
+        "A": "255.0.0.0",
+        "B": "255.255.0.0",
+        "C": "255.255.255.0",
+        "D": "255.255.255.128",
+        "E": "255.255.255.252"
+      },
+      "correctOption": "C",
+      "createdAt": "2026-12-09T09:33:57.471Z",
+      "updatedAt": "2026-12-09T09:33:57.471Z"
+    },
+    {
+      "id": "q_kjd_3",
+      "packageId": "pkg_kjd_praktik",
+      "orderIndex": 3,
+      "type": "PG",
+      "weight": 10,
+      "prompt": "Perangkat jaringan yang bekerja pada Layer 3 model OSI untuk meneruskan paket antar jaringan berbeda adalah ...",
+      "options": {
+        "A": "Repeater",
+        "B": "Hub",
+        "C": "Switch Unmanaged",
+        "D": "Router",
+        "E": "Access Point"
+      },
+      "correctOption": "D",
+      "createdAt": "2026-12-09T09:33:57.471Z",
+      "updatedAt": "2026-12-09T09:33:57.471Z"
+    },
+    {
+      "id": "q_kjd_4",
+      "packageId": "pkg_kjd_praktik",
+      "orderIndex": 4,
+      "type": "ESAI",
+      "weight": 20,
+      "prompt": "Jelaskan perbedaan utama antara kabel UTP tipe Straight-Through dan Cross-Over beserta contoh penggunaannya!",
+      "essayKey": "Straight-Through menghubungkan perangkat berbeda (PC ke Switch); Cross-Over menghubungkan perangkat sejenis (Switch ke Switch atau PC ke PC) bila tanpa Auto-MDIX.",
+      "createdAt": "2026-12-09T09:33:57.471Z",
+      "updatedAt": "2026-12-09T09:33:57.471Z"
+    },
+    {
+      "id": "q_fis_1",
+      "packageId": "pkg_fis_kinematika",
+      "orderIndex": 1,
+      "type": "PG",
+      "weight": 10,
+      "prompt": "Satuan Internasional (SI) untuk besaran percepatan adalah ...",
+      "options": {
+        "A": "m/s",
+        "B": "m/s²",
+        "C": "km/jam",
+        "D": "N/m",
+        "E": "kg·m/s"
+      },
+      "correctOption": "B",
+      "createdAt": "2026-12-09T09:33:57.471Z",
+      "updatedAt": "2026-12-09T09:33:57.471Z"
+    },
+    {
+      "id": "q_fis_2",
+      "packageId": "pkg_fis_kinematika",
+      "orderIndex": 2,
+      "type": "PG",
+      "weight": 10,
+      "prompt": "Sebuah mobil bergerak lurus beraturan dengan kecepatan 20 m/s selama 15 detik. Jarak tempuh mobil adalah ...",
+      "options": {
+        "A": "150 m",
+        "B": "200 m",
+        "C": "250 m",
+        "D": "300 m",
+        "E": "350 m"
+      },
+      "correctOption": "D",
+      "createdAt": "2026-12-09T09:33:57.471Z",
+      "updatedAt": "2026-12-09T09:33:57.471Z"
+    },
+    {
+      "id": "q_fis_3",
+      "packageId": "pkg_fis_kinematika",
+      "orderIndex": 3,
+      "type": "PG",
+      "weight": 10,
+      "prompt": "Hukum I Newton dikenal juga sebagai hukum ...",
+      "options": {
+        "A": "Aksi-Reaksi",
+        "B": "Kelembaman (Inersia)",
+        "C": "Gravitasi Universal",
+        "D": "Kekekalan Energi",
+        "E": "Momentum Sudut"
+      },
+      "correctOption": "B",
+      "createdAt": "2026-12-09T09:33:57.471Z",
+      "updatedAt": "2026-12-09T09:33:57.471Z"
+    },
+    {
+      "id": "q_fis_4",
+      "packageId": "pkg_fis_kinematika",
+      "orderIndex": 4,
+      "type": "ESAI",
+      "weight": 20,
+      "prompt": "Sebuah benda bermassa 4 kg didorong dengan gaya 24 N pada lantai licin. Hitunglah percepatan benda tersebut!",
+      "essayKey": "Hukum II Newton: a = F / m = 24 N / 4 kg = 6 m/s².",
+      "createdAt": "2026-12-09T09:33:57.471Z",
+      "updatedAt": "2026-12-09T09:33:57.471Z"
+    },
+    {
+      "id": "q_bin_1",
+      "packageId": "pkg_bin_uh1",
+      "orderIndex": 1,
+      "type": "PG",
+      "weight": 5,
+      "prompt": "Struktur utama teks eksposisi secara berurutan terdiri atas ...",
+      "options": {
+        "A": "Orientasi – Komplikasi – Resolusi",
+        "B": "Tesis – Argumentasi – Penegasan Ulang",
+        "C": "Pernyataan Umum – Deretan Penjelas – Interpretasi",
+        "D": "Abstraksi – Krisis – Reaksi – Koda",
+        "E": "Identifikasi – Deskripsi Bagian – Simpulan"
+      },
+      "correctOption": "B",
+      "createdAt": "2026-12-09T09:33:57.471Z",
+      "updatedAt": "2026-12-09T09:33:57.471Z"
+    },
+    {
+      "id": "q_bin_2",
+      "packageId": "pkg_bin_uh1",
+      "orderIndex": 2,
+      "type": "PG",
+      "weight": 5,
+      "prompt": "Kalimat yang menggunakan kata baku sesuai EYD V adalah ...",
+      "options": {
+        "A": "Ia membeli obat di apotik dekat rumah.",
+        "B": "Analisa data dilakukan secara bertahap.",
+        "C": "Praktek laboratorium berjalan dengan tertib.",
+        "D": "Jadwal ujian telah ditetapkan sesuai prosedur.",
+        "E": "Aktifitas belajar dimulai pukul tujuh pagi."
+      },
+      "correctOption": "D",
+      "createdAt": "2026-12-09T09:33:57.471Z",
+      "updatedAt": "2026-12-09T09:33:57.471Z"
+    }
+  ],
+  "exams": [
+    {
+      "id": "exm_mat_aktif",
+      "title": "Ulangan Harian 1: Matematika Wajib",
+      "subjectId": "sub_mat",
+      "packageId": "pkg_mat_uts",
+      "packageTitle": "Paket A — Trigonometri & Persamaan Linear",
+      "classIds": [
+        "cls_x_ipa_1",
+        "cls_x_ipa_2"
+      ],
+      "startAt": "2026-12-16T08:57:08.504Z",
+      "endAt": "2026-12-16T11:57:08.504Z",
+      "durationMinutes": 90,
+      "minSubmitMinutes": 30,
+      "requireCamera": true,
+      "randomizeQuestionsAndOptions": true,
+      "showScoreToStudent": true,
+      "token": "MAT9K4",
+      "createdBy": "usr_admin_demo",
+      "createdAt": "2026-12-09T09:27:08.504Z",
+      "updatedAt": "2026-12-09T09:27:08.504Z"
+    },
+    {
+      "id": "exm_kjd_aktif",
+      "title": "Evaluasi Tengah Semester: Jaringan Dasar",
+      "subjectId": "sub_kjd",
+      "packageId": "pkg_kjd_praktik",
+      "packageTitle": "Paket Uji Coba — Topologi & Subnetting IPv4",
+      "classIds": [
+        "cls_xi_tkj_2"
+      ],
+      "startAt": "2026-12-16T09:07:08.504Z",
+      "endAt": "2026-12-16T12:07:08.504Z",
+      "durationMinutes": 60,
+      "minSubmitMinutes": 20,
+      "requireCamera": false,
+      "randomizeQuestionsAndOptions": true,
+      "showScoreToStudent": true,
+      "token": "TKJ4R8",
+      "createdBy": "usr_admin_demo",
+      "createdAt": "2026-12-09T09:27:08.504Z",
+      "updatedAt": "2026-12-09T09:27:08.504Z"
+    },
+    {
+      "id": "exm_bin_terjadwal",
+      "title": "Penilaian Harian Bahasa Indonesia",
+      "subjectId": "sub_bin",
+      "packageId": "pkg_bin_uh1",
+      "packageTitle": "Paket B — Teks Eksposisi & Kebahasaan",
+      "classIds": [
+        "cls_x_ipa_1",
+        "cls_xi_tkj_2"
+      ],
+      "startAt": "2026-12-17T12:30:00.000Z",
+      "endAt": "2026-12-17T14:00:00.000Z",
+      "durationMinutes": 60,
+      "minSubmitMinutes": 15,
+      "requireCamera": false,
+      "randomizeQuestionsAndOptions": false,
+      "showScoreToStudent": true,
+      "token": "BIN7M2",
+      "createdBy": "usr_admin_demo",
+      "createdAt": "2026-12-09T09:27:08.504Z",
+      "updatedAt": "2026-12-16T09:45:27.052Z"
+    },
+    {
+      "id": "exm_fis_selesai",
+      "title": "Kuis Diagnostik Fisika Dasar",
+      "subjectId": "sub_fis",
+      "packageId": "pkg_fis_kinematika",
+      "packageTitle": "Paket A — Gerak Lurus & Dinamika Partikel",
+      "classIds": [
+        "cls_x_ipa_1",
+        "cls_x_ipa_2"
+      ],
+      "startAt": "2026-12-14T09:27:08.504Z",
+      "endAt": "2026-12-14T11:27:08.504Z",
+      "durationMinutes": 45,
+      "minSubmitMinutes": 15,
+      "requireCamera": false,
+      "randomizeQuestionsAndOptions": true,
+      "showScoreToStudent": false,
+      "token": "FIS3P9",
+      "createdBy": "usr_admin_demo",
+      "createdAt": "2026-12-09T09:27:08.504Z",
+      "updatedAt": "2026-12-09T09:27:08.504Z"
+    }
+  ],
+  "results": [
+    {
+      "id": "res_mat_budi",
+      "examScheduleId": "exm_mat_aktif",
+      "packageId": "pkg_mat_uts",
+      "studentId": "usr_siswa_demo",
+      "classId": "cls_x_ipa_1",
+      "submittedAt": "2026-12-16T09:21:57.471Z",
+      "durationTakenMinutes": 48,
+      "isSimulated": true,
+      "answers": [
+        {
+          "questionId": "q_mat_1",
+          "type": "PG",
+          "selectedOption": "C"
+        },
+        {
+          "questionId": "q_mat_2",
+          "type": "PG",
+          "selectedOption": "C"
+        },
+        {
+          "questionId": "q_mat_3",
+          "type": "PG",
+          "selectedOption": "B"
+        },
+        {
+          "questionId": "q_mat_4",
+          "type": "PG",
+          "selectedOption": "A"
+        },
+        {
+          "questionId": "q_mat_5",
+          "type": "ESAI",
+          "essayAnswer": "Diketahui panjang tangga = 6 m dan sudut 60 derajat. Tinggi dinding = 6 × sin 60° = 6 × 0,5√3 = 3√3 meter.",
+          "manualScore": 18
+        }
+      ]
+    },
+    {
+      "id": "res_mat_rizky",
+      "examScheduleId": "exm_mat_aktif",
+      "packageId": "pkg_mat_uts",
+      "studentId": "usr_siswa_3",
+      "classId": "cls_x_ipa_2",
+      "submittedAt": "2026-12-16T09:28:57.471Z",
+      "durationTakenMinutes": 54,
+      "isSimulated": true,
+      "answers": [
+        {
+          "questionId": "q_mat_1",
+          "type": "PG",
+          "selectedOption": "C"
+        },
+        {
+          "questionId": "q_mat_2",
+          "type": "PG",
+          "selectedOption": "C"
+        },
+        {
+          "questionId": "q_mat_3",
+          "type": "PG",
+          "selectedOption": "A"
+        },
+        {
+          "questionId": "q_mat_4",
+          "type": "PG",
+          "selectedOption": "B"
+        },
+        {
+          "questionId": "q_mat_5",
+          "type": "ESAI",
+          "essayAnswer": "Sin 60° = depan / miring, maka tinggi = 6 × 1/2 √3 = 3√3 m.",
+          "manualScore": 20
+        }
+      ]
+    },
+    {
+      "id": "res_kjd_nadia",
+      "examScheduleId": "exm_kjd_aktif",
+      "packageId": "pkg_kjd_praktik",
+      "studentId": "usr_siswa_2",
+      "classId": "cls_xi_tkj_2",
+      "submittedAt": "2026-12-16T09:25:57.471Z",
+      "durationTakenMinutes": 39,
+      "isSimulated": true,
+      "answers": [
+        {
+          "questionId": "q_kjd_1",
+          "type": "PG",
+          "selectedOption": "C"
+        },
+        {
+          "questionId": "q_kjd_2",
+          "type": "PG",
+          "selectedOption": "C"
+        },
+        {
+          "questionId": "q_kjd_3",
+          "type": "PG",
+          "selectedOption": "D"
+        },
+        {
+          "questionId": "q_kjd_4",
+          "type": "ESAI",
+          "essayAnswer": "Kabel straight dipakai untuk perangkat berbeda seperti PC ke switch, sedangkan cross-over untuk perangkat sejenis misalnya switch ke switch.",
+          "manualScore": null
+        }
+      ]
+    },
+    {
+      "id": "res_fis_budi",
+      "examScheduleId": "exm_fis_selesai",
+      "packageId": "pkg_fis_kinematika",
+      "studentId": "usr_siswa_demo",
+      "classId": "cls_x_ipa_1",
+      "submittedAt": "2026-12-14T11:28:57.471Z",
+      "durationTakenMinutes": 38,
+      "isSimulated": true,
+      "answers": [
+        {
+          "questionId": "q_fis_1",
+          "type": "PG",
+          "selectedOption": "B"
+        },
+        {
+          "questionId": "q_fis_2",
+          "type": "PG",
+          "selectedOption": "D"
+        },
+        {
+          "questionId": "q_fis_3",
+          "type": "PG",
+          "selectedOption": "B"
+        },
+        {
+          "questionId": "q_fis_4",
+          "type": "ESAI",
+          "essayAnswer": "a = F / m = 24 / 4 = 6 m/s².",
+          "manualScore": 20
+        }
+      ]
+    },
+    {
+      "id": "res_fis_rizky",
+      "examScheduleId": "exm_fis_selesai",
+      "packageId": "pkg_fis_kinematika",
+      "studentId": "usr_siswa_3",
+      "classId": "cls_x_ipa_2",
+      "submittedAt": "2026-12-14T11:23:57.471Z",
+      "durationTakenMinutes": 41,
+      "isSimulated": true,
+      "answers": [
+        {
+          "questionId": "q_fis_1",
+          "type": "PG",
+          "selectedOption": "B"
+        },
+        {
+          "questionId": "q_fis_2",
+          "type": "PG",
+          "selectedOption": "C"
+        },
+        {
+          "questionId": "q_fis_3",
+          "type": "PG",
+          "selectedOption": "B"
+        },
+        {
+          "questionId": "q_fis_4",
+          "type": "ESAI",
+          "essayAnswer": "Percepatan = 24 dibagi 4 sama dengan 6.",
+          "manualScore": 17
+        }
+      ]
+    }
+  ],
+  "examSessions": [],
+  "sessions": [
+    {
+      "token": "3aa1a6e179132c89983bfb2e8c8470f7fb4c219df8e68c40",
+      "userId": "usr_siswa_demo",
+      "createdAt": "2026-12-16T09:27:11.001Z"
+    },
+    {
+      "token": "6323e80f2be43e7eac38a8e8ee4ba2700035034589477f26",
+      "userId": "usr_guru_demo",
+      "createdAt": "2026-12-16T09:33:58.972Z"
+    },
+    {
+      "token": "5e8efac2a840306a6ac9119a854b446ce2b94ab8b5057abe",
+      "userId": "usr_admin_demo",
+      "createdAt": "2026-12-16T09:43:43.976Z"
+    },
+    {
+      "token": "b5f0ef256441ba36bd9d429843d602f7b39b4b4ef076d3a6",
+      "userId": "usr_admin_demo",
+      "createdAt": "2026-12-16T10:54:38.664Z"
+    },
+    {
+      "token": "e02779946c21ae6d3a887ec36bee26f0439f65eef8407e4f",
+      "userId": "usr_guru_demo",
+      "createdAt": "2026-12-16T10:54:38.688Z"
+    },
+    {
+      "token": "449279c05b5c9371d7802b7a162d24663f7b2a89db33cc6f",
+      "userId": "usr_siswa_demo",
+      "createdAt": "2026-12-16T10:54:38.701Z"
+    },
+    {
+      "token": "6c732adc138297503c13b4635200c910dfc75c6702ef61e1",
+      "userId": "usr_admin_demo",
+      "createdAt": "2026-12-16T13:04:40.447Z"
+    },
+    {
+      "token": "4578a58d7ea58e2cf6a8d2db71bcc764a99d3f6017aa399c",
+      "userId": "usr_admin_demo",
+      "createdAt": "2026-12-16T13:16:13.502Z"
+    },
+    {
+      "token": "a85554783e530609e59b66f664feafb4b9ee86a7b7796911",
+      "userId": "usr_admin_demo",
+      "createdAt": "2026-12-16T13:16:48.330Z"
+    },
+    {
+      "token": "ba771f9f6702bedad5e0a455ac3275cd711317ee6f7a24d5",
+      "userId": "usr_guru_demo",
+      "createdAt": "2026-12-16T13:16:48.352Z"
+    },
+    {
+      "token": "1cef5d23f350494d8023d5036206ae5fd995226882d727d1",
+      "userId": "usr_admin_demo",
+      "createdAt": "2026-12-16T13:17:04.147Z"
+    },
+    {
+      "token": "43e0af479d4dfaf1822814eff67de0732282950f829b7449",
+      "userId": "usr_admin_demo",
+      "createdAt": "2026-12-16T13:17:27.539Z"
+    },
+    {
+      "token": "ff37d35d5cffc99705c3bc065ff54c96e37c68d1267f01ca",
+      "userId": "usr_admin_demo",
+      "createdAt": "2026-12-16T14:15:20.380Z"
+    },
+    {
+      "token": "78669f4181018d44d7f3e43391a1bf0fd682be9120e2df90",
+      "userId": "usr_guru_demo",
+      "createdAt": "2026-12-16T14:15:20.852Z"
+    },
+    {
+      "token": "17ac30ea1a69746ee178ca18edfeb6eded26e24c41ac11b0",
+      "userId": "usr_admin_demo",
+      "createdAt": "2026-12-18T10:05:14.574Z"
+    },
+    {
+      "token": "4cb3b78e8a4deacbd7c00df4dec353f97fddbfb9c1c2c349",
+      "userId": "usr_admin_demo",
+      "createdAt": "2026-12-18T13:18:40.339Z"
+    },
+    {
+      "token": "8817fa899fcfe0134c9d3dc0c229e589918adad5008df330",
+      "userId": "usr_admin_demo",
+      "createdAt": "2026-12-18T13:19:01.524Z"
+    },
+    {
+      "token": "0cedd90d00e392b18090ac79b5d15198eaa1013371146385",
+      "userId": "usr_admin_demo",
+      "createdAt": "2026-12-18T13:20:51.821Z"
+    },
+    {
+      "token": "15e1582672745722a8343bc9f9bcdea93b57c04014c7564b",
+      "userId": "usr_admin_demo",
+      "createdAt": "2026-12-20T13:37:59.434Z"
+    }
+  ]
+}

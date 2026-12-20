@@ -1,0 +1,6 @@
+{
+  "name": "CendekiaCBT — Ulangan Online",
+  "description": "Fondasi aplikasi web Ulangan Online (Computer-Based Test) untuk Admin, Guru, dan Siswa dengan manajemen master data, jadwal ujian, dan token akses.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
