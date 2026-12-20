@@ -136,6 +136,19 @@
       "passwordHash": "8c489d4c1c517fa936d46529c8ad8df8:4cacea6066d17464c85d0064757c8c86f9a160dc47358bc0076c84bb125c4bf10e24ff16d48fc8ea9d0b93849c69377595acb37d274eafc89464c3045dd54e38",
       "createdAt": "2026-12-09T09:27:08.504Z",
       "encryptedPassword": "b6bad0a5685109a4a463248b:b9d1dbcad36041baee5e28659676fe9f:45e88775f82b5fcd"
+    },
+    {
+      "id": "usr_admin_demo_2",
+      "role": "ADMIN",
+      "identityNumber": "99999",
+      "email": "admin.demo@cendekia.sch.id",
+      "fullName": "Administrator Demo",
+      "classId": null,
+      "isActive": true,
+      "isDemo": true,
+      "demoPasswordHint": "admin2026",
+      "passwordHash": "d23f3e9d3ffacb27eaf3197e7ad59a1a:081d94ad4f1bd034f12e86e1bda19c169bfb7298c8f4b0a825629f49e6f33d89c6c1530ec2b3e335db0bbc69965e6eaadf5e73a9d6a4e648280fd11388743930",
+      "createdAt": "2026-12-13T14:35:47.904Z"
     }
   ],
   "packages": [
@@ -798,6 +811,16 @@
       "token": "v1.eyJ1aWQiOiJ1c3JfYWRtaW5fZGVtbyIsImlhdCI6MTc5Nzc3NjgwNjM1MywiZXhwIjoxNzk4MzgxNjA2MzUzLCJqdGkiOiJjMjcyZjJlYmE3ZjU3MjcwYmFmZGRjMTUifQ.2KLO8eMMJ6v65eNBrw7hIBxfQTdW902bxij9WLmSPrI",
       "userId": "usr_admin_demo",
       "createdAt": "2026-12-20T14:26:46.354Z"
+    },
+    {
+      "token": "v1.eyJ1aWQiOiJ1c3JfYWRtaW5fZGVtbyIsImlhdCI6MTc5Nzc3NzM1ODI0OSwiZXhwIjoxNzk4MzgyMTU4MjQ5LCJqdGkiOiJlZDFkNDZlY2QwMDA2ZjgyMjYzN2RlYTMifQ.9-eTpOuQYqNN63Sylnvs6MqfCeNPGsBbHf495ms_Jr4",
+      "userId": "usr_admin_demo",
+      "createdAt": "2026-12-20T14:35:58.250Z"
+    },
+    {
+      "token": "v1.eyJ1aWQiOiJ1c3JfYWRtaW5fZGVtb18yIiwiaWF0IjoxNzk3Nzc3MzU4MzIwLCJleHAiOjE3OTgzODIxNTgzMjAsImp0aSI6IjAxNjA5ZDIyMWMxNDIzYWQ4NDIwNjEzYiJ9.2HzmJzRSbf8yMYziRl0bv_5VuHhfeaaeQDEIT9OYcfA",
+      "userId": "usr_admin_demo_2",
+      "createdAt": "2026-12-20T14:35:58.320Z"
     }
   ]
 }

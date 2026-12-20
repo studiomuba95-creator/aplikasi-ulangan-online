@@ -608,6 +608,19 @@ function buildInitialDatabase(): CbtDatabase {
       createdAt: created,
     },
     {
+      id: 'usr_admin_demo_2',
+      role: 'ADMIN',
+      identityNumber: '99999',
+      email: 'admin.demo@cendekia.sch.id',
+      fullName: 'Administrator Demo',
+      classId: null,
+      isActive: true,
+      isDemo: true,
+      demoPasswordHint: 'admin2026',
+      passwordHash: hashPassword('admin2026'),
+      createdAt: created,
+    },
+    {
       id: 'usr_guru_demo',
       role: 'GURU',
       identityNumber: '1985041201',
@@ -915,6 +928,26 @@ function loadDatabase(): CbtDatabase {
       database.users.unshift(seedAdmin);
       mutated = true;
     }
+  }
+  if (
+    !database.users.some(
+      (u) => u.id === 'usr_admin_demo_2' || u.identityNumber.toLowerCase() === '99999',
+    )
+  ) {
+    database.users.push({
+      id: 'usr_admin_demo_2',
+      role: 'ADMIN',
+      identityNumber: '99999',
+      email: 'admin.demo@cendekia.sch.id',
+      fullName: 'Administrator Demo',
+      classId: null,
+      isActive: true,
+      isDemo: true,
+      demoPasswordHint: 'admin2026',
+      passwordHash: hashPassword('admin2026'),
+      createdAt: created,
+    });
+    mutated = true;
   }
   if (database.questions.length === 0) {
     database.questions = buildInitialQuestions(created);
